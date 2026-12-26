@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>2027 Savings Challenge</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="brand">৳ <span>MY SAVINGS</span></div>
+      <button id="loginBtn" class="primary">Google দিয়ে লগইন</button>
+    </header>
+    <section class="hero">
+      <p class="eyebrow">2027 SAVINGS CHALLENGE</p>
+      <h1>১–৩৬৫ টাকা সঞ্চয়</h1>
+      <p class="muted">যেকোনো নম্বর বেছে জমাও, তারপর টিক দাও।</p>
+      <div class="amount" id="total">৳০</div>
+      <div class="progress"><div id="progressBar"></div></div>
+      <div class="stats">
+        <div><strong id="remaining">৳৬৬,৭৯৫</strong><span>বাকি</span></div>
+        <div><strong id="count">০ / ৩৬৫</strong><span>সম্পন্ন</span></div>
+        <div><strong id="percent">০%</strong><span>অগ্রগতি</span></div>
+      </div>
+    </section>
+    <section class="toolbar">
+      <input id="search" type="number" min="1" max="365" placeholder="নম্বর খুঁজুন (১–৩৬৫)">
+      <button id="showAll" class="secondary">সব দেখাও</button>
+    </section>
+    <section class="grid" id="grid" aria-label="Savings numbers"></section>
+    <footer>
+      <p id="status">প্রথমে Google দিয়ে লগইন করো।</p>
+      <div class="footer-actions">
+        <button id="backupBtn" class="secondary">Backup ডাউনলোড</button>
+        <label class="secondary upload">Backup ফেরত আনো<input id="restoreInput" type="file" accept="application/json"></label>
+      </div>
+      <p class="tiny">Cloud Sync চালু থাকলে একই Google অ্যাকাউন্টে অন্য ফোন থেকেও হিসাব পাওয়া যাবে। Backup ফাইলও নিরাপদে রেখে দিও।</p>
+      <button id="logoutBtn" class="text-button" hidden>লগআউট</button>
+    </footer>
+  </main>
+  <script>if ("serviceWorker" in navigator) window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));</script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
