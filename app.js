@@ -4,12 +4,12 @@ import { getAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChang
 import { getFirestore, collection, doc, getDocs, setDoc, deleteDoc } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore.js";
 
 const firebaseConfig = {
-  apiKey: "PASTE_API_KEY",
-  authDomain: "PASTE_PROJECT_ID.firebaseapp.com",
-  projectId: "PASTE_PROJECT_ID",
-  storageBucket: "PASTE_PROJECT_ID.firebasestorage.app",
-  messagingSenderId: "PASTE_MESSAGING_SENDER_ID",
-  appId: "PASTE_APP_ID"
+  apiKey: "AIzaSyDaub0ePrpVDA7YHp8HGUMerUe0Vl3dRHU",
+  authDomain: "savings-challenge-2027-765d6.firebaseapp.com",
+  projectId: "savings-challenge-2027-765d6",
+  storageBucket: "savings-challenge-2027-765d6.firebasestorage.app",
+  messagingSenderId: "471703212174",
+  appId: "1:471703212174:web:7be6a7a51a0e19752ef9df"
 };
 
 const $ = id => document.getElementById(id);
