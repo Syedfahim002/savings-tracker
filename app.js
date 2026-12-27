@@ -65,6 +65,16 @@ function controls() {
 }
 
 function render() {
+    const greeting = $("greeting");
+
+  if (user) {
+    greeting.textContent =
+      `Hello ${user.displayName || "User"}, your savings`;
+    greeting.hidden = false;
+  } else {
+    greeting.textContent = "";
+    greeting.hidden = true;
+  }
   const sum = [...done].reduce((a, b) => a + b, 0);
   $("total").textContent = money(sum);
   $("remaining").textContent = money(TOTAL_GOAL - sum);

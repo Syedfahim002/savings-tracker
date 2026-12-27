@@ -488,3 +488,39 @@ footer {
 }
 .upload input { max-width: 100%; }
 button.secondary:disabled { opacity: .55; cursor: default; }
+#greeting {
+  margin: 6px 0 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--gold);
+  letter-spacing: normal;
+}
+
+.year-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 600px) {
+  .year-toolbar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .year-toolbar label {
+    grid-column: 1 / -1;
+  }
+
+  .year-toolbar select {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .year-toolbar button {
+    white-space: nowrap;
+  }
+}
