@@ -15,7 +15,7 @@ const firebaseConfig = {
 const $ = id => document.getElementById(id);
 const TOTAL_GOAL = 66795;
 let auth, db, user = null, done = new Set(), busy = new Set();
-const bn = n => new Intl.NumberFormat("bn-BD").format(n);
+const bn = n => new Intl.NumberFormat("en-US").format(n);
 const money = n => "৳" + bn(n);
 
 function render() {
