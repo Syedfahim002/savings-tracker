@@ -524,3 +524,15 @@ button.secondary:disabled { opacity: .55; cursor: default; }
     white-space: nowrap;
   }
 }
+.developer-credit {
+  margin: 18px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.developer-credit strong {
+  color: var(--gold);
+}
