@@ -456,3 +456,35 @@ footer {
     width: 100%;
   }
 }
+
+/* Dashboard progress and controls */
+.progress {
+  height: 11px;
+  background: rgba(255,255,255,.1);
+  border-radius: 50px;
+  overflow: hidden;
+}
+#progressBar {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(90deg, #ff9626, #ffd16b);
+  border-radius: inherit;
+  transition: width .3s ease;
+}
+.year-toolbar, .footer-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 14px 0;
+}
+.year-toolbar { justify-content: flex-start; }
+.upload {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px;
+}
+.upload input { max-width: 100%; }
+button.secondary:disabled { opacity: .55; cursor: default; }

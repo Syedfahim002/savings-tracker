@@ -78,7 +78,21 @@ Open the downloaded project folder in Visual Studio Code.
 
 ### 4. Run the Application
 
-Use a local development server to open `index.html`.
+Use a local development server to open `index.html`:
+
+```bash
+python3 -m http.server 8000
+```
+
+Open http://localhost:8000 in your browser. Google login requires the hosting domain to be configured in Firebase.
+
+## Sync and backup
+
+Firestore is the source of truth for each year. Changes from another connected device are reflected in the tracker. Backup restore adds the saved numbers to the selected year and checks the backup year when present. It does not remove existing numbers.
+
+The service worker caches the app shell and SDK files it has encountered. Login, cloud loading and saving still require a network connection. Offline use is limited to previously cached resources.
+
+The project was checked with JavaScript syntax checks and simulated data tests. Live Google login and Firestore integration need verification in your Firebase project.
 
 ## 🔒 Security
 
